@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Switch Image</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            transition: 0.4s ease;
+        }
+
+        button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            background-color: #ff00d46a;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img id="myImage" src="IMG_1840.jpg" alt="Image">
+        <br>
+        <button id="myButton" onclick="changeImage()">Open me</button>
+    </div>
+
+    <script>
+        function changeImage() {
+            // Change image
+            document.getElementById("myImage").src ="IMG_1841.jpg";
+
+            // Hide button
+            document.getElementById("myButton").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
